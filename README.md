@@ -60,9 +60,9 @@ Three PySpark notebooks run inside Microsoft Fabric:
 | Component | Technology |
 |---|---|
 | Agent framework | LangGraph (StateGraph + MemorySaver) |
-| LLM | Claude claude-opus-4-7 (Anthropic) |
+| LLM | Anthropic API (claude-opus-4-7 + claude-haiku-4-5) |
 | Data platform | Microsoft Fabric Lakehouse |
-| SQL engine | Fabric SQL Analytics Endpoint (T-SQL) |
+| SQL engine | Microsoft Fabric SQL Analytics Endpoint (T-SQL) |
 | Auth | Azure AD — AzureCliCredential / DeviceCodeCredential |
 | UI | Streamlit |
 | Data processing | PySpark (in Fabric notebooks) |
